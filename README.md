@@ -127,36 +127,3 @@
 </script>
 </body>
 </html>
-<!-- [โค้ด HTML แบบเต็ม สามารถดูได้ในไฟล์บน GitHub ของคุณ] -->
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <!-- ... (ส่วน meta และ link css) ... -->
-</head>
-<body class="site site-lang-en">
-    <!-- ... (ส่วน Header, Navigation, และ Hero Section) ... -->
-
-    <!-- Destinations Grid (เพิ่มครบทุกประเทศ) -->
-    <div id="a19f59d24dbe003983a76b0266345434" class="wb_element wb-layout-element">
-        <div class="wb_content wb-layout-horizontal">
-            <!-- 🇹🇭 Thailand -->
-            <!-- 🇮🇩 Indonesia -->
-            <!-- 🇻🇳 Vietnam -->
-            <!-- 🇸🇬 Singapore -->
-            <!-- 🇲🇾 Malaysia -->
-            <!-- 🇵🇭 Philippines -->
-            <!-- 🇰🇭 Cambodia -->
-            <!-- 🇱🇦 Laos -->
-            <!-- [รายละเอียดการ์ดข้อมูลของแต่ละประเทศ] -->
-        </div>
-    </div>
-
-    <!-- [ส่วน Footer] -->
-    <footer style="background: #222; color: #fff; padding: 40px 20px;">
-        <!-- ... (ข้อมูล Asia Venture, Links, Contact) ... -->
-    </footer>
-
-    <!-- ... (script) ... -->
-</body>
-</html>
-
